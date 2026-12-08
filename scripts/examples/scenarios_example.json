@@ -1,0 +1,6 @@
+[
+  {"name": "quiet_year", "services": [{"service": "preventive", "allowed": 250, "count": 1}, {"service": "pcp", "allowed": 150, "count": 1}, {"service": "generic", "allowed": 15, "count": 4}]},
+  {"name": "typical_chronic", "services": [{"service": "preventive", "allowed": 250, "count": 1}, {"service": "pcp", "allowed": 150, "count": 4}, {"service": "specialist", "allowed": 280, "count": 3}, {"service": "lab", "allowed": 120, "count": 4}, {"service": "generic", "allowed": 15, "count": 12}, {"service": "brand", "allowed": 550, "count": 12}]},
+  {"name": "er_plus_imaging", "services": [{"service": "pcp", "allowed": 150, "count": 2}, {"service": "er", "allowed": 2600, "count": 1}, {"service": "imaging", "allowed": 1100, "count": 1}, {"service": "specialist", "allowed": 280, "count": 2}]},
+  {"name": "surgery_year", "services": [{"service": "pcp", "allowed": 150, "count": 3}, {"service": "specialist", "allowed": 280, "count": 4}, {"service": "imaging", "allowed": 1100, "count": 2}, {"service": "inpatient", "allowed": 38000, "count": 1}]}
+]

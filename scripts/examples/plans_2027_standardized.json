@@ -1,0 +1,22 @@
+[
+  {"name": "Expanded Bronze (std 2027)", "premium_monthly": 520, "deductible": 7500, "moop": 12000, "coinsurance": 0.5, "hsa_eligible": true,
+   "rules": {"pcp": {"copay": 50, "ded_applies": false}, "specialist": {"copay": 100, "ded_applies": false},
+             "urgent": {"copay": 75, "ded_applies": false}, "generic": {"copay": 25, "ded_applies": false},
+             "brand": {"copay": 50, "ded_applies": true}, "specialty": {"copay": 500, "ded_applies": true},
+             "er": {"coinsurance": 0.5}, "inpatient": {"coinsurance": 0.5}, "imaging": {"coinsurance": 0.5}, "lab": {"coinsurance": 0.5}}},
+  {"name": "Standard Silver (std 2027)", "premium_monthly": 703, "deductible": 6400, "moop": 10300, "coinsurance": 0.4, "hsa_eligible": false,
+   "rules": {"pcp": {"copay": 40, "ded_applies": false}, "specialist": {"copay": 80, "ded_applies": false},
+             "urgent": {"copay": 60, "ded_applies": false}, "generic": {"copay": 20, "ded_applies": false},
+             "brand": {"copay": 40, "ded_applies": false}, "specialty": {"copay": 350, "ded_applies": true},
+             "er": {"coinsurance": 0.4}, "inpatient": {"coinsurance": 0.4}, "imaging": {"coinsurance": 0.4}, "lab": {"coinsurance": 0.4}}},
+  {"name": "Silver 87 CSR (std 2027)", "premium_monthly": 703, "deductible": 800, "moop": 3600, "coinsurance": 0.3, "hsa_eligible": false,
+   "rules": {"pcp": {"copay": 20, "ded_applies": false}, "specialist": {"copay": 40, "ded_applies": false},
+             "urgent": {"copay": 30, "ded_applies": false}, "generic": {"copay": 10, "ded_applies": false},
+             "brand": {"copay": 20, "ded_applies": false}, "specialty": {"copay": 250, "ded_applies": true},
+             "er": {"coinsurance": 0.3}, "inpatient": {"coinsurance": 0.3}, "imaging": {"coinsurance": 0.3}, "lab": {"coinsurance": 0.3}}},
+  {"name": "Gold (std 2027)", "premium_monthly": 694, "deductible": 2500, "moop": 8600, "coinsurance": 0.25, "hsa_eligible": false,
+   "rules": {"pcp": {"copay": 30, "ded_applies": false}, "specialist": {"copay": 60, "ded_applies": false},
+             "urgent": {"copay": 45, "ded_applies": false}, "generic": {"copay": 15, "ded_applies": false},
+             "brand": {"copay": 30, "ded_applies": false}, "specialty": {"copay": 250, "ded_applies": false},
+             "er": {"coinsurance": 0.25}, "inpatient": {"coinsurance": 0.25}, "imaging": {"coinsurance": 0.25}, "lab": {"coinsurance": 0.25}}}
+]
