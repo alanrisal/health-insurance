@@ -190,3 +190,58 @@ Treat this as a fallback to discuss with the employer, not the plan.
 4. **Do not enroll in COBRA** if they want the tax credit.
 5. **End the Oscar plan** on HealthCare.gov the day before the PEO plan starts. Give at least 14 days' notice so they are not billed for an extra month.
 6. **If they choose a Bronze HSA plan:** they can put about **$750** into an HSA for that month ($9,000 family limit ÷ 12). This is minor, but it is a tax deduction.
+
+---
+
+# Addendum (Dec 10, 2026): four options, including plans HealthCare.gov does not show
+
+**Method.**
+- **ACA plans on HealthCare.gov:** joined the CMS 2027 plan, rate and service-area files for Williamson County. Every ACA plan a carrier filed there **is also on HealthCare.gov**; there are no off-exchange-only versions in the CMS data.
+- **Plans sold elsewhere:** looked for carriers selling in Austin outside HealthCare.gov. Three kinds exist:
+  - an ACA carrier that has left the exchange but still sells directly (**Moda Health**)
+  - **Texas Farm Bureau Health Plans** (not insurance under Tex. Ins. Code §1682)
+  - **short-term medical** plans
+
+| | **1. Oscar Bronze Classic 4700** | **2. Moda Select Texas Gold 1000 Direct** | **3. Texas Farm Bureau Health Plans HDHP** | **4. Short-term medical (e.g., UnitedHealthcare / Golden Rule)** |
+|---|---|---|---|---|
+| Shown on HealthCare.gov? | Yes | **No.** Moda left the marketplace for 2027 and sells directly | **No** | **No** |
+| ACA-compliant (guaranteed issue, pre-existing conditions covered, all essential benefits) | Yes | **Yes** | No: medically underwritten | No: underwritten; excludes conditions diagnosed or treated in the past 2 years |
+| Monthly premium, family of 4 | **$1,895.75** (verified, CMS rate file) | **Quote needed.** Moda 1-844-827-6571. Filed rate change +22.5% for 2027 | **Quote needed.** tfbhp.com or 877-500-0140. Farm Bureau membership required | **Quote needed.** Usually the cheapest of the four |
+| Can it get a premium tax credit? | **Yes**, if 2027 income is under $132,000 | No (off-exchange) | No | No |
+| Network | Oscar EPO (Ascension Seton, St. David's in 2025; BSW not listed) | Moda Select EPO, Hays/Travis/Williamson; anchored by **Ascension Seton**; out-of-network not covered | **UnitedHealthcare Choice Plus**: broad, national, with out-of-network benefits at 60/40 | Usually a national PPO network (UnitedHealthcare for Golden Rule) |
+| Deductible | $4,700 per person / $9,400 family | **$1,000 / $2,000** | Choose $2,250 / $3,750 / $4,500 / $7,500 (the $7,500 option is family-wide for 4 or more people) | Typically $1,000–$10,000 per person, chosen at purchase |
+| Out-of-pocket max (in network) | $12,000 / $24,000 | $10,000 / $20,000 | $6,750 / $8,450 / $13,500 / $16,875 depending on deductible; **unlimited out of network** | Varies; benefit caps (lifetime max often $250K–$2M) |
+| Before the deductible | $70 PCP, $125 specialist, $4 generics, $0 virtual urgent care | PCP, specialist, urgent care, mental health, kids' vision and most drugs are covered before the deductible; $0 virtual urgent care (CirrusMD) | Nothing, even preventive and well-child care (80/20 after the deductible); Teladoc full price until the deductible is met | Usually only office copays, depending on the plan |
+| Maternity, mental health, Rx | Covered | Covered | Covered (Rx 80/20 after the deductible) | Often excluded or capped |
+| Start date | Jan 1 if picked by **Dec 15** | Jan 1 (open enrollment runs to Jan 15; direct enrollment) | 1st of the month **after underwriting approval** (Jan 1 is not guaranteed) | **As soon as the day after approval** |
+| One-month use | Cancel through HealthCare.gov | Cancel with Moda | Check the cancellation terms in the contract | Terms of **1 month** are available |
+| SBC "fracture" example | $2,800 | $1,500 (Mia) | — | — |
+
+## How I'd present them
+
+1. **Oscar Bronze Classic 4700: the safe default.** It is the only option that can get a subsidy, which could make it $0–$660 for the month if income is under $132,000. Price verified, ACA-protected, $904 under COBRA.
+2. **Moda Gold 1000 Direct: the plan he won't find on HealthCare.gov.**
+   - It is a full ACA plan with a **$1,000 deductible**, far lower than anything Oscar offers at gold.
+   - Doctor visits and most drugs are covered before the deductible.
+   - Moda left the exchange for 2027, so its plans **do not appear on HealthCare.gov**, but it still sells them directly in Williamson County.
+   - The tradeoffs: no subsidy, a narrow Ascension Seton-centered EPO, and a carrier that just raised rates 22.5% and left the marketplace. That raises a stability question for a longer stay, but not for one month.
+   - **Get the quote:** it only makes sense if it comes in under $2,800.
+3. **Texas Farm Bureau HDHP: the broadest network.**
+   - UnitedHealthcare Choice Plus is a much wider network than any Austin ACA plan, and it covers some care out of network.
+   - The $4,500 family-deductible option caps in-network costs at $13,500, below Oscar Bronze's $24,000.
+   - The tradeoffs: medical underwriting (it can decline someone or exclude a condition), not ACA, no subsidy, preventive care is not free, and it may not be approved in time for Jan 1.
+   - Best if the family is healthy and wants their current doctors, especially Baylor Scott & White.
+4. **Short-term medical: the cheapest bridge.**
+   - It can start the day after approval and be bought for exactly one month. This makes sense for a one-month gap only if the family is healthy and has **no** ongoing conditions, pregnancy or regular prescriptions.
+   - Anything treated in the past 2 years is excluded, and claims can trigger a review of medical records (post-claims underwriting).
+   - Ending a short-term plan does **not** open a special enrollment window, which only matters if the Rippling PEO start date slips.
+
+**What I couldn't verify:** prices for options 2–4. Moda, Farm Bureau and the short-term carriers publish no rate tables; prices come only from their quote tools or by phone. Get all three quotes the same day, then compare each against **$2,800 (COBRA)** and **$1,895.75 (Oscar)**. If his household income is under $132,000, Oscar with the tax credit will almost certainly be the cheapest of the four.
+
+**Sources (addendum):**
+- Moda 2027 Texas SBCs (Bronze 10,000 / Silver 4000 / Gold 1000 Direct) at modahealth.com/shop/our-2027-plans
+- Texas Farm Bureau Health Plans schedules of benefits (Major Medical, Advanced Choice, HDHP PY2027) at tfbhp.com
+- UnitedHealthcare/Golden Rule short-term page, uhone.com/insurance/short-term
+- healthinsurance.org Texas short-term page
+- thetexasdispatch.com and healthcareinsider.com on 2027 Austin carrier exits
+- acasignups.net 2027 Texas rate filings (Moda +22.51%)
