@@ -36,6 +36,14 @@ scripts/
 sources.md                        Bibliography (Out-of-Pocket articles, IRS/CMS/KFF)
 ```
 
+## Use it from ChatGPT, Claude or another chat assistant
+
+No install needed. Paste this into any assistant that can open web links:
+
+> I need help choosing a US health insurance plan for 2027. Act as my health insurance navigator: first open and follow https://raw.githubusercontent.com/alanrisal/health-insurance/main/START.md (it loads the skill and says what to ask me), then ask me your first questions.
+
+`web/start.html` is a one-page launcher that opens this prompt in ChatGPT, Claude, Perplexity or Grok (and copies it for Gemini). `?llm=chatgpt` (or `claude`, `perplexity`, `grok`) redirects straight there.
+
 ## Quick start for an agent
 
 1. Read `SKILL.md`. Follow the gates; load a reference module only when its gate is active.

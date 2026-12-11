@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop for health insurance with your AI</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1220;color:#e8eef5;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  main{max-width:560px;padding:32px}
+  h1{font-size:28px;margin:0 0 8px}
+  p{color:#b8c2d3;line-height:1.5}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+  a.btn,button.btn{display:block;text-align:center;padding:14px;border-radius:12px;background:#141d2e;border:1px solid #2a3a55;color:#e8eef5;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+  a.btn:hover,button.btn:hover{border-color:#4fd1a5}
+  small{color:#7c879a}
+  #copied{color:#4fd1a5;min-height:1.2em}
+</style>
+</head>
+<body>
+<main>
+  <h1>Find your 2027 health plan with your own AI</h1>
+  <p>Pick your assistant. It opens with the start prompt filled in, reads the free Health Insurance Navigator skill, and asks you a few questions. No account with us, nothing stored here.</p>
+  <div class="grid" id="buttons"></div>
+  <p id="copied"></p>
+  <small>Decision support, not legal or tax advice. Don't share your Social Security number with any chatbot. Source: github.com/alanrisal/health-insurance</small>
+</main>
+<script>
+// The start prompt. Keep it short: it travels inside a URL.
+const PROMPT = "I need help choosing a US health insurance plan for 2027. Act as my health insurance navigator: first open and follow https://raw.githubusercontent.com/alanrisal/health-insurance/main/START.md (it loads the skill and says what to ask me), then ask me your first questions.";
+
+const q = encodeURIComponent(PROMPT);
+const TARGETS = {
+  chatgpt:    {label: "ChatGPT",    url: "https://chatgpt.com/?q=" + q},
+  claude:     {label: "Claude",     url: "https://claude.ai/new?q=" + q},
+  perplexity: {label: "Perplexity", url: "https://www.perplexity.ai/search?q=" + q},
+  grok:       {label: "Grok",       url: "https://grok.com/?q=" + q},
+  // Gemini has no reliable prefill link: copy the prompt, then open Gemini.
+  gemini:     {label: "Gemini",     url: "https://gemini.google.com/app", copy: true},
+  copy:       {label: "Copy prompt", url: null, copy: true}
+};
+
+async function go(key){
+  const t = TARGETS[key];
+  if (t.copy) {
+    try { await navigator.clipboard.writeText(PROMPT);
+          document.getElementById("copied").textContent = "Prompt copied. Paste it into the chat."; }
+    catch(e){ window.prompt("Copy this prompt:", PROMPT); }
+  }
+  if (t.url) window.location.href = t.url;
+}
+
+// Route mode: /start?llm=chatgpt redirects immediately (for one-click links in posts).
+const llm = new URLSearchParams(location.search).get("llm");
+if (llm && TARGETS[llm] && TARGETS[llm].url && !TARGETS[llm].copy) {
+  window.location.replace(TARGETS[llm].url);
+}
+
+const box = document.getElementById("buttons");
+for (const [key, t] of Object.entries(TARGETS)) {
+  const b = document.createElement("button");
+  b.className = "btn"; b.textContent = t.label; b.onclick = () => go(key);
+  box.appendChild(b);
+}
+</script>
+</body>
+</html>
