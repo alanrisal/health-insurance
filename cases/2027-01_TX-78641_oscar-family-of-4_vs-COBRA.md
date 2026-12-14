@@ -245,3 +245,36 @@ Treat this as a fallback to discuss with the employer, not the plan.
 - healthinsurance.org Texas short-term page
 - thetexasdispatch.com and healthcareinsider.com on 2027 Austin carrier exits
 - acasignups.net 2027 Texas rate filings (Moda +22.51%)
+
+---
+
+## Addendum (2026-12-14): pediatrician constraint, North Austin Pediatrics
+
+Source: naustinpeds.com/policies-insurance (practice's own list).
+
+- **Accepted:** "Blue Cross Blue Advantage HMO (Marketplace Plan)" and BCBS PPO, plus Aetna/Cigna/Humana/UHC commercial PPO lines.
+- **Not accepted:** **Oscar**, UHC Marketplace, Cigna Marketplace, Medicaid/CHIP/Sendero, Aetna HMO and Humana HMO. The page also says "Marketplace HMO plans" and "not covered by MOST Marketplace Plans".
+- Because of that, the Oscar picks above (and BCBSTX MyBlue Health, which uses a separate narrow network) would leave the kids **out-of-network**.
+
+Matching plans on denta.com/plans (78641, Williamson County, 41/38/8/5, 199 plans listed). Premiums are full price before APTC and match the CMS rate PUF:
+
+| Plan (BCBSTX) | Type | Family / mo | Ded / MOOP (individual) |
+|---|---|---|---|
+| **Blue Advantage Bronze HMO – Standard HSA** | HMO, HSA | **$2,131.93** | $7,500 / $12,000 |
+| Blue Advantage Bronze HMO – Signature HSA | HMO, HSA | $2,245.39 | $8,500 / $8,500 |
+| Blue Advantage Plus Bronze – Standard HSA | POS, HSA | $2,273.54 | $7,500 / $12,000 |
+| Blue Advantage Plus Bronze – Signature HSA | POS, HSA | $2,393.22 | $4,500 / $8,500 |
+| Blue Advantage Silver HMO – Signature 1 | HMO | $2,645.43 | $1,600 / $12,000 |
+
+Notes:
+
+- The Balance HSA plan costs the same as Standard but has an $11,750 deductible, so it is dominated.
+- Every Blue Advantage gold plan costs more than $3,000, which is above the $2,800 COBRA quote.
+- Wellpoint POS plans are cheaper but are not on the practice's list.
+
+**Pick:** Blue Advantage Bronze HMO – Standard HSA, at $668/mo under COBRA. Name a North Austin Pediatrics doctor as each child's PCP at enrollment.
+
+**Before buying:**
+
+- Confirm in-network status with both the practice and the BCBSTX Provider Finder, with the network set to "Blue Advantage HMO". The practice's page lists marketplace Blue Advantage HMO as accepted but also says marketplace HMOs are not.
+- Enroll by Dec 15 for a Jan 1 start.
